@@ -167,3 +167,95 @@ Now we need to choose the type of storage we want to use for our database. The o
 We also need to select a storage size. I recommend starting at the lowest value (10GB) and then enabling the Automatic Storage Increase option. this will automatically add more storage space (and cost) if your database reaches the size limits of the storage drives. 
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Connections
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_10.png">
+<br>
+
+With the machine specifications set we need to make sure we can access the database. We will want to make sure that the option for Public IP is selected and then use the **ADD NETWORK** option to authorize CIDR range "0.0.0.0/0" to access our database.
+<br>
+<br>
+**NOTE:** This will allow any computer on the internet to attempt to connect to our database. However, they would still need to know the Username and Password to access it. This configuration is not secure but is necessary while setting up our wiki. Once we have completed the wiki installation we will come back and secure this by removing the public access. 
+<br>
+<br>
+See the page on [[Securing Cloud SQL]]
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Backups
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_11.png">
+<br>
+
+Speaking of risk management we now need to select if we would like our database to be backed up, and if so when and where. I have selected to have the database backed up up automatically between 2 and 6 am and I have the backups being stored in a single region that is the same as where I have my database. If you want to be more secure you can have the backups stored in a separate region so that the chances of a disaster destroying your data is minimized. I am also limiting the number of backups to keep to 7. 
+
+<br>
+<br>
+Google also offers an option to specify a point in time recovery. This allows you to restore a database state down to the second. In my case this would be overkill and would also increase the cost as it requires database replication. 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Maintenance
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_12.png">
+<br>
+
+Like the backups you can schedule when you would like Google to perform system maintenance. I am choosing sundays between 12 and 1 am which is next to our backup windows. I do not have any prefernce on what order Google performs the updates so I set this to "any".
+
+<br>
+<br>
+It should also be notes that this maintenance does not happen every Sunday it happens every few months. 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Instance Overview
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_13.png">
+<br>
+
+Once we have completed the above settings we can create our instance. Google will take several minutes to configure and start your database server It will have a loading indicator, but when that is done you will be shown a page similar to the one here. This is the overview page for your MySQL instance. It will tell you things like the current CPU/Ram usage, number of requests per second, your system configuration, your IP addresses, etc.
+<br>
+<br>
+For the moment our setup of the MySQL database is complete. You will need to know the Username (default is "root"), the Password you created when setting up the database, and the Public IP which is shown on this page. We will use these things later when installing the wiki.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# Next Steps
+ [[Creating Storage Buckets]]
