@@ -7,6 +7,12 @@ It should be noted that using google buckets to store files for our server less 
 <br>
 <br>
 
+For our purpsoes we will need to follow these steps twice as we want to create two separate buckets.
+1. A bucket to Store our Wiki configuration files
+2. A bucket to store our uploaded images 
+<br>
+<br>
+
 ## Navigate to Cloud Storage
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/storage_01.png">
 <br>
@@ -100,3 +106,81 @@ As you access the data less and less the cost to store the data goes down, but a
 <br>
 <br>
 For the purposed of the wiki I am going to use the **Standard** storage class. The price is slightly higher to store the data but not knowing how often the data will be read by users means I also need to minimize my read costs. 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Object Control
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/storage_06.png">
+<br>
+
+The next step is to set object controls. Think of this as the permissions you want to set for each file. You are given the choice to set one policy and have it applied to all of the files in your bucket. Or to set the policy for each file in your bucket. For ease of administering your buckets I recommend using a Uniform set of controls and only switching to per file permissions if you have a very specific need for it.
+<br>
+<br>
+You can also enable an option to ensure that the files in your bucket are not able to be accessed by the public. I recommend enabling this. In my use case I do not expect to have any sensitive information or files but it is still good practice to prevent accidental access.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Object Versioning and Encryption 
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/storage_07.png">
+<br>
+
+These last few settings cover object protection by either allowing you to set a minimum number of days to retain files or by keeping backups of file revisions. In my case I do not want to have the bucket enforce a minimum number of days to keep a file. I also do not want it to handle file verisoning as MediaWiki will do that for us. So I will go with **None**
+<br>
+<br>
+
+The last option is if you would like for google to manage the keys it uses to encrypt your data while it is stored in buckets. Or if you would like to supply your own encryption keys. I personally trust google to manage my keys because again I do not expect to have any sensitive data stored here.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+## Overview
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/storage_08.png)
+<br>
+<br>
+
+Once you have completed these steps for both your configuration files bucket and your images bucket you should see a list similar to the one above on your Cloud Storage Overview page.
+<br>
+<br>
+
+# Next Steps
+[[Creating a Service Account]]
