@@ -241,19 +241,13 @@ It should also be notes that this maintenance does not happen every Sunday it ha
 <br>
 
 ## Instance Overview
-<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_13.png">
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_13.png)
 <br>
 
 Once we have completed the above settings we can create our instance. Google will take several minutes to configure and start your database server It will have a loading indicator, but when that is done you will be shown a page similar to the one here. This is the overview page for your MySQL instance. It will tell you things like the current CPU/Ram usage, number of requests per second, your system configuration, your IP addresses, etc.
 <br>
 <br>
-For the moment our setup of the MySQL database is complete. You will need to know the Username (default is "root"), the Password you created when setting up the database, and the Public IP which is shown on this page. We will use these things later when installing the wiki.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+For the moment our setup of the MySQL database is complete. You will need to know the Username (default is "root"), the Password you created when setting up the database, and the Public IP which is shown on your overview page. We will use these things later when installing the wiki.
 <br>
 <br>
 
