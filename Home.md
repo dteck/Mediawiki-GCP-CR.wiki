@@ -11,14 +11,14 @@ The steps we need to take to set up the infrastructure and to create our custom 
 # Infrastructure Setup
 System Diagram: [Google Cloud Run Stateless](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/MediaWiki_GCP_System_Diagram.png)
 <br>
-[[Create Cloud SQL Database]] <br>
-[[Create Storage Buckets]] <br>
-[[Create Service Account for FUSE mounting]] <br>
-[[Create Artifact Registry]] <br>
-[[Create Custom docker Image]] <br>
-[[Upload Custom docker Image]] <br>
-[[Create Cloud run Instance]] <br>
-[[Set Up Wiki]] <br>
-[[Secure Cloud SQL]] <br>
-[[Upload Wiki Configuration Files]] <br>
-[[Update Cloud Run Variables]] <br>
+[[Creating a Cloud SQL Database]] <br>
+[[Creating Storage Buckets]] <br>
+[[Creating a Service Account]] <br>
+[[Creating an Artifact Registry]] <br>
+[[Creating a Custom Docker Image]] <br>
+[[Upload the Custom Docker Image]] <br>
+[[Creating a Cloud Run Instance]] <br>
+[[Setting Up your Wiki]] <br>
+[[Securing Cloud SQL]] <br>
+[[Uploading Wiki Configuration Files]] <br>
+[[Updating Cloud Run Variables]] <br>
