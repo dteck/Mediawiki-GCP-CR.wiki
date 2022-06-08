@@ -144,9 +144,26 @@ We will need to select the [Region](https://cloud.google.com/compute/docs/region
 Keep in mind that you will want to use the same region for all of the resources we set up. Putting resources in different regions will add latency as well as additional data transfer costs. But if your service needs to handle failure it may be a good idea to have it be Multi-zonal. This means there will be more than one copy of it in a region so if a datacenter fails traffic for your service will be directed to another datacenter in the same region.
 
 <br>
+
+## Machine Type
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_08.png">
 <br>
+
+For our machine type we have a few choices Shared Core, Lightweight, Standard, and High Memory. I am going with "**Shared core**" as I expect light and intermittent use of this database. so the shared core will burst up to a full vCPU when needed but not hold that core when it doesn't need it. That will allow us to save money as we are not using the resource all the time. An important consideration is that you should pick a machine type that will have enough ram to hold your largest tables. Again in my case 600mb should be more than enough to hold my wiki tables. 
 <br>
-<br>
+
+You can read more about the different types of machines available here: [Machine Types](https://cloud.google.com/compute/docs/machine-types)
 <br>
 <br>
 
+## Storage Types and Capacity
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/sql_09.png">
+<br>
+
+Now we need to choose the type of storage we want to use for our database. The options are for Solid state drives ([SSD](https://en.wikipedia.org/wiki/Solid-state_drive)) and Hard Disk Drives ([HDD](https://en.wikipedia.org/wiki/Hard_disk_drive)). The solid state drives are faster with higher throughput but also cost more per hour. In my case I am not worried about the slightly slower read and write speeds so I will go with Hard disk drives to lower my costs.
+<br>
+<br>
+
+We also need to select a storage size. I recommend starting at the lowest value (10GB) and then enabling the Automatic Storage Increase option. this will automatically add more storage space (and cost) if your database reaches the size limits of the storage drives. 
+<br>
+<br>
