@@ -70,3 +70,8 @@ docker push tag us-central1-docker.pkg.dev/wiki/modified-mediawiki/mediawiki-goo
 ![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/docker_push.png)
 <br>
 You will see progress bars on the screen as docker works to push your image up to Google. When this is done you will be able to see your new image inside of your artifact registry.
+
+<br>
+
+# Next Steps
+[[Creating a Cloud Run Instance]]
