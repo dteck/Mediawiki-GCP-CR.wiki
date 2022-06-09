@@ -7,7 +7,7 @@ It should be noted that using google buckets to store files for our server less 
 <br>
 <br>
 
-For our purpsoes we will need to follow these steps twice as we want to create two separate buckets.
+For our purposes we will need to follow these steps twice as we want to create two separate buckets.
 1. A bucket to Store our Wiki configuration files
 2. A bucket to store our uploaded images 
 <br>
