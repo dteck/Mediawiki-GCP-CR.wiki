@@ -16,7 +16,7 @@ System Diagram: [Google Cloud Run Stateless](https://raw.githubusercontent.com/d
 * [[Creating a Service Account]] <br>
 * [[Creating an Artifact Registry]] <br>
 * [[Creating a Custom Docker Image]] <br>
-* [[Upload the Custom Docker Image]] <br>
+* [[Uploading the Custom Docker Image]] <br>
 * [[Creating a Cloud Run Instance]] <br>
 * [[Setting Up your Wiki]] <br>
 * [[Securing Cloud SQL]] <br>
