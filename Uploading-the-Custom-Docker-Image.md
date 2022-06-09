@@ -56,6 +56,7 @@ The command to upload the image is
 docker push [Region]-docker.pkg.dev/[Project Name]/[Repository Name]/[Image Name]:[Image Tag]
 ```
 Where again you replace the items in the brackets with your details.
+<br>
 Example:
 * Region = us-central1
 * Project Name = wiki
