@@ -49,3 +49,23 @@ docker image tag us-central1-docker.pkg.dev/wiki/modified-mediawiki/mediawiki-go
 ```
 
 ## Uploading or "Pushing" the Image
+With the image now the proper name and our authentication set up we can use the Docker "push" command from our command prompt to upload the image to our Artifact Registry and Repository.
+
+The command to upload the image is
+```Dockerfile
+docker push [Region]-docker.pkg.dev/[Project Name]/[Repository Name]/[Image Name]:[Image Tag]
+```
+Where again you replace the items in the brackets with your details.
+Example:
+* Region = us-central1
+* Project Name = wiki
+* Repository Name = modified-mediawiki
+* Image Name = mediawiki-google
+* Image Tag = Ver1
+
+```Dockerfile
+docker push tag us-central1-docker.pkg.dev/wiki/modified-mediawiki/mediawiki-google:Ver1
+```
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/docker_push.png)
+<br>
+You will see progress bars on the screen as docker works to push your image up to Google. When this is done you will be able to see your new image inside of your artifact registry.
