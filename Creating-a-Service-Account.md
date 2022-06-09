@@ -29,22 +29,13 @@ To start we will want to go to our Service Accounts page. We will need to scroll
 <br>
 
 ## Create New Service Account
-<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/service_acc_02.png">
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/service_acc_02.png)
 <br>
 
 The Service Account overview page will show you a list of the current Service Accounts in your project. Google will have created several that it uses internally to connect your resources so do not be surprised to see items already here.
 <br>
 <br>
 To create a new Service Account you want to use the "**Create Service Account**" button at the top of the screen.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 <br>
 <br>
 
