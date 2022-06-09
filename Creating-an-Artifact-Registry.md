@@ -89,4 +89,4 @@ With your Repository created you will need to note the location of the repositor
 <br>
 
 # Next Steps
-[[Creating an Artifact Registry]]
+[[Creating a Custom Docker Image]]
