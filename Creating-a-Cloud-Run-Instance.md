@@ -83,7 +83,9 @@ You will be asked to select a container image to use when starting the service. 
 <br>
 <br>
 <br>
+
+## CPU Allocation
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_04.png">
 <br>
-<br>
-<br>
-<br>
+
+You will be given the options to have the CPU only on when it is handling a request or to have one fully dedicated to your service. In my case I am happy to let the CPU idle when my service is not being used. It saves money and only adds a small delay to requests while Google allocated CPU power to any incoming requests.
