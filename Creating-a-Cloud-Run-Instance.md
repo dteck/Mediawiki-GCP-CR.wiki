@@ -52,7 +52,8 @@ Google refers to Cloud Run instances as Services so for your first instance you 
 
 ## Create Instance
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03.png">
-<img align="right" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03_1.png">
+<br>
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03_1.png">
 
 
 You will be asked to select a container image to use when starting the service. clicking on the Select button will being up a second menu where you will want to select your **Artifact Registry** then use the arrow buttons to navigate to your **Repository** and your desired **Image** and **Version**.
