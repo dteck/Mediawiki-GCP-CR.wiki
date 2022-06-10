@@ -122,3 +122,60 @@ Just because we are allowing people to navigate to our page does not mean that w
 <br>
 <br>
 
+## Container Options
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_08.png">
+<br>
+
+Here we need to tell Google what port inside of the container to send traffic to. For our purposes we want to use port 80. that is where the Apache web server is listening.
+<br>
+<br>
+There is also a section for changing the Entry point and Arguments that are run when the container starts. I recommend leaving these blank if you do not know what you are doing. These are set in the Dockerfile when creating the image and making changes can cause the container to crash. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Capacity
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_09.png">
+<br>
+
+Here we can set how much RAM and how many CPUs to attach to each container. As well as how long to wait for a response from a container, and how many connections we believe that each container can handle at once.
+<br>
+<br>
+
+To properly determine these numbers we would need to perform some load testing but for now I am going with 1 CPU and 0.5GB of Ram with a wait of 300 seconds and a maximum of 80 connections per container. 
+<br>
+<br>
+<br>
+<br>
+
+## Environmental Variables and Secrets
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_10.png">
+<br>
+
+This is where we will add any details that we want to expose to the system as [Environment variables](https://en.wikipedia.org/wiki/Environment_variable). For our purposes we will use these variables as a way to remove sensitive information from the container as well as to provide an easily updateable external source of information.
+
+* **FQDN**: Stands for Fully Qualified Domain Name. This will be updated in a later step after we launch our service and are given its Uniform Resource Locator (URL)
+* **DBHOST**: This is where we will set the location of a Unix Socket that connects our container to our database. Using both the MediaWiki and the Google Cloud requirements it will need to be in the form of "localhost:/cloudsql/[Cloud SQL Connection Name]"
+* **DBNAME**: This will be the name of our database inside of our Cloud SQL server.
+* **DBPREFIX**: This will be a prefix to our table names (if applicable) inside of our Cloud SQL server
+* **configbucket**: This should be the name of the storage bucket you created to hold your configuration files
+* **imagebucket**: this should be the name of the storage bucket you created to hold uploaded images and files
+<br>
+<br>
+
+Do not worry about knowing what values to add here yet. We are simply adding them now so that we can update the values in a later step. 
+<br>
+<br>
+
+Secrets are another way to attach sensitive information to a container that we will not be using or covering in this instance.
+<br>
+<br>
+
+## Environmental Variables and Secrets
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_11.png">
+<br>
