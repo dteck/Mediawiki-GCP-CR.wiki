@@ -92,8 +92,6 @@ You will be given the options to have the CPU only on when it is handling a requ
 <br>
 <br>
 <br>
-<br>
-<br>
 
 ## Autoscaling
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_05.png">
@@ -103,3 +101,24 @@ Another trick that Cloud Run can do is to launch multiple containers with the sa
 <br>
 <br>
 In my case I am allowing it to scale all the way down to zero containers. This is effectively having no service running. It means that there will be a small delay of a few seconds for the first person to come along and request my service ([Cold Starts](https://cloud.google.com/run/docs/configuring/min-instances)). But it also means that when not in use I will not be billed for having resources allocated.
+
+## Allowed Traffic
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_06.png">
+<br>
+
+Google will allow you to select where you want to allow traffic from. This is generally used when you have a service you want to use but you want to make sure it is not available to the public. You can use this to allow only internal traffic from your account or set up your own internal load balancer. 
+<br>
+<br>
+
+For our purposes we will "**allow all traffic**" as this will let people reach our service from the internet.
+<br>
+<br>
+
+## Authentication
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_07.png">
+<br>
+
+Just because we are allowing people to navigate to our page does not mean that we are allowing them access to it. With this option we can either allow everyone to access our service or we can restrict it to only people who have authenticated with our [IAM](https://cloud.google.com/iam) policy.
+<br>
+<br>
+
