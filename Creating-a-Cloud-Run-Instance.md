@@ -70,5 +70,8 @@ Google refers to Cloud Run instances as Services so for your first instance you 
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
 
 You will be asked to select a container image to use when starting the service. clicking on the Select button will being up a second menu where you will want to select your **Artifact Registry** then use the arrow buttons to navigate to your **Repository** and your desired **Image** and **Version**.
