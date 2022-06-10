@@ -88,4 +88,18 @@ You will be asked to select a container image to use when starting the service. 
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_04.png">
 <br>
 
-You will be given the options to have the CPU only on when it is handling a request or to have one fully dedicated to your service. In my case I am happy to let the CPU idle when my service is not being used. It saves money and only adds a small delay to requests while Google allocated CPU power to any incoming requests.
+You will be given the options to have the CPU only on when it is handling a request or to have one fully dedicated to your service. In my case I am happy to let the CPU idle when my service is not being used. This means I will not be billed when my service is not in use.
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Autoscaling
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_05.png">
+<br>
+
+Another trick that Cloud Run can do is to launch multiple containers with the same image and route traffic to each one separately to handle large volumes of requests. Then as the demand decreased it can shut down unused containers to save costs. 
+<br>
+<br>
+In my case I am allowing it to scale all the way down to zero containers. This is effectively having no service running. It means that there will be a small delay of a few seconds for the first person to come along and request my service ([Cold Starts](https://cloud.google.com/run/docs/configuring/min-instances)). But it also means that when not in use I will not be billed for having resources allocated.
