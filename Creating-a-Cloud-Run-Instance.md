@@ -176,6 +176,37 @@ Secrets are another way to attach sensitive information to a container that we w
 <br>
 <br>
 
-## Environmental Variables and Secrets
+## Cloud SQL Connection
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_11.png">
 <br>
+
+In the connections tab we find an option to add a connection to Cloud SQL. This builds the Unix Socket between the Cloud Run instance and our Cloud SQL instance. We will want to Add the connection to our Cloud SQL server.
+<br>
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_12.png">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Cloud SQL Connection
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_13.png">
+<br>
+
+
