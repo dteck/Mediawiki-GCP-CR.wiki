@@ -214,8 +214,33 @@ In the connections tab we find an option to add a connection to Cloud SQL. This 
 <br>
 
 
-## Cloud SQL Connection
+## Service Account
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_13.png">
 <br>
 
+Under the Security Tab we are able to select which service account we would like to attach to our Cloud Run Instance. We will want to select the FUSE service account we created in previous steps ([[Creating a Service Account]]).
+<br>
+<br>
 
+without selecting our created service account then container will not be able to connect to our storage buckets. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Instance Overview
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_15.png)
+<br>
+
+with all of our options set we can create our new Cloud Run Instance. It may take serval minutes for Google to build up your service, but once it has started you will be shown a screen like the one above that tells you the URL to the container and several key metrics for its performance.
+<br>
+<br>
+
+# Next Steps
+[[Setting Up your Wiki]]
