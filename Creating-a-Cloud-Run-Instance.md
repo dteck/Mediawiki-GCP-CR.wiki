@@ -201,7 +201,7 @@ In the connections tab we find an option to add a connection to Cloud SQL. This 
 <br>
 <br>
 
-<img align="right" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_12.png">
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_12.png">
 <br>
 <br>
 <br>
