@@ -52,7 +52,7 @@ Google refers to Cloud Run instances as Services so for your first instance you 
 
 ## Create Instance
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03.png">
-<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03_1.png">
+<img align="right" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_03_1.png">
 <br>
 <br>
 <br>
