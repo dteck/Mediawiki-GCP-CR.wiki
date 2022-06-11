@@ -173,10 +173,10 @@ This is where we will add any details that we want to expose to the system as [E
 
 * **FQDN**: Stands for Fully Qualified Domain Name. This will be updated in a later step after we launch our service and are given its Uniform Resource Locator (URL)
 * **DBHOST**: This is where we will set the location of a Unix Socket that connects our container to our database. Using both the MediaWiki and the Google Cloud requirements it will need to be in the form of "localhost:/cloudsql/[Cloud SQL Connection Name]"
-* **DBNAME**: This will be the name of our database inside of our Cloud SQL server.
-* **DBPREFIX**: This will be a prefix to our table names (if applicable) inside of our Cloud SQL server
-* **configbucket**: This should be the name of the storage bucket you created to hold your configuration files
-* **imagebucket**: this should be the name of the storage bucket you created to hold uploaded images and files
+* **DBNAME**: This will be the name of our database inside of Cloud SQL
+* **DBPREFIX**: This will be a prefix to our table names (if applicable)
+* **CONFIGBUCKET**: Name of the storage bucket to hold configuration files
+* **IMAGEBUCKET**: Name of the storage bucket to hold uploaded images and files
 <br>
 <br>
 
