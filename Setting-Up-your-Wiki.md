@@ -3,19 +3,9 @@ Now that we have set up our infrastructure it is time to build the [MediaWiki](h
 
 ## Navigate to MediaWiki Setup
 ![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_00.png)
-
 <br>
 
 From the cloud Run page you will be shown the URL to access your service. Clicking on this will take you to your Mediawiki installation page.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 <br>
 <br>
 
