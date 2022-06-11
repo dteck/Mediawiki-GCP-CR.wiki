@@ -175,6 +175,8 @@ This is where we will add any details that we want to expose to the system as [E
 * **DBHOST**: This is where we will set the location of a Unix Socket that connects our container to our database. Using both the MediaWiki and the Google Cloud requirements it will need to be in the form of "localhost:/cloudsql/[Cloud SQL Connection Name]"
 * **DBNAME**: This will be the name of our database inside of Cloud SQL
 * **DBPREFIX**: This will be a prefix to our table names (if applicable)
+* **DBUSER**: Username used to access your Cloud SQL databse
+* **DBPASS**: Password used to access your Cloud SQL databse
 * **CONFIGBUCKET**: Name of the storage bucket to hold configuration files
 * **IMAGEBUCKET**: Name of the storage bucket to hold uploaded images and files
 <br>
