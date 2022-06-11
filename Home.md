@@ -20,5 +20,5 @@ System Diagram: [Google Cloud Run Stateless](https://raw.githubusercontent.com/d
 * [[Creating a Cloud Run Instance]] <br>
 * [[Setting Up your Wiki]] <br>
 * [[Securing Cloud SQL]] <br>
-* [[Uploading Wiki Configuration Files]] <br>
+* [[Modifying and Uploading Wiki Configuration Files]] <br>
 * [[Updating Cloud Run Variables]] <br>
