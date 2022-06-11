@@ -153,6 +153,18 @@ To properly determine these numbers we would need to perform some load testing b
 <br>
 <br>
 
+## Execution Environment
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_second_gen.png">
+<br>
+<br>
+Here we need to select the execution environment that our container will run on. We will need to run our containers on "Second Generation" as this environment allows us to access the filesystem. This filesystem access is how we mount our buckets as volumes.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ## Environmental Variables and Secrets
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/cloud_run_10.png">
 <br>
