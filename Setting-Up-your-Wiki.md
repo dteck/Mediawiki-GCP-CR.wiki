@@ -2,7 +2,8 @@
 Now that we have set up our infrastructure it is time to build the [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) tables and set our configuration options. MediaWiki makes this easy for us by putting itself into setup mode when it cannot find a file called LocalSettings.php. This setup mode will help us build the LocalSettings file that we will then store in our configuration bucket. 
 
 ## Navigate to MediaWiki Setup
-<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_00.png">
+![](https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_00.png)
+
 <br>
 
 From the cloud Run page you will be shown the URL to access your service. Clicking on this will take you to your Mediawiki installation page.
