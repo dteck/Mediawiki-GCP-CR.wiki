@@ -49,8 +49,6 @@ From here you want to go down the **0.0.0.0/0** network and on the right hand si
 <br>
 <br>
 <br>
-<br>
-<br>
 
 # Next Steps
 [[Modifying and Uploading Wiki Configuration Files]]
