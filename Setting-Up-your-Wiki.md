@@ -216,6 +216,105 @@ Parser Hooks can be thought of as extensions that add abilities to your page. Ag
 <br>
 <br>
 
-## Parser Hooks
+## Media Handlers
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_14.png">
 <br>
+
+There is only one option listed here and that is for an extension to allow MediaWiki to handle PDF files. I dont forsee the use of PDFs on my wiki but in case the users want to add them I am including it here. 
+<br>
+<br>
+
+## Spam Filters
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_15.png">
+<br>
+
+Again since MediaWiki assumes you will be operating publicly they allow you to add extensions to help decrease the amount of spam edits that might happen. Things like making you confirm an edit before it gets posted, or backlisting certain titles or keywords. as I plan to restrict access to the pages I will not be enabling these extensions. I would recommend them if you are not forcing users to log in. 
+
+## API
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_16.png">
+<br>
+
+This extension will allow you to make an API call to get an image of an entire page. I am enabling this in case there is ever a need for archiving the pages. I don't foresee it being necessary but again I want to have the option available.
+
+## Additional Extensions
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_17.png">
+<br>
+
+Here there are a few miscellaneous extensions that you can enable. I am enabling all of them except for the OAuth which does require additional set up. Things like the [TextExtract](https://www.mediawiki.org/wiki/Extension:TextExtracts) allow you to pull all of the text off of a page. [Multimedia Viewer](https://www.mediawiki.org/wiki/Extension:MultimediaViewer) opens images in a preview box instead of hard linking to the image, etc.
+<br>
+<br>
+<br>
+
+## Enable Uploads and set a logo
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_18.png">
+<br>
+
+Here you are able to set the option to allow users to upload files and images or not. We went thought he trouble if connecting our storage buckets to our cloud Run instance so that we could allow users to upload files and images. So we will enable this option and leave the folders at the default locations.
+<br>
+<br>
+
+We will set the logo location when we make our edits to the configuration file so for now you can leave it as is. 
+<br>
+<br>
+<br>
+<br>
+
+## Cache
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_19.png">
+<br>
+
+Here you can set different options for Caching pages and images. If you are not familiar with caches I recommend leaving these options as their default. I will also be leaving it at the default of letting PHP handle my caches. 
+<br>
+<br>
+<br>
+
+## Confirm setup
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_20.png">
+<br>
+
+With all of the options set you will be asked to confirm your choices before the installer builds your database tables
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Installation Progress and confirmation
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_21.png">
+<br>
+
+You will be shown a page where you can watch the installation progress and see confirmation of the completion of each step.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Download Configuration File
+<img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_22.png">
+<br>
+
+The installer will have generated a configuration file (LocalSettings.php) for you based on the options you selected during the setup process. You will need to save this file to your computer so that we can make a few modifications and then add it to our configuration buckets.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# Next Steps
+[[Securing Cloud SQL]]
